@@ -1,0 +1,14 @@
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\First c# Program\First c# Program\bin\Debug\net8.0\First c# Program.exe
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\First c# Program\First c# Program\bin\Debug\net8.0\First c# Program.deps.json
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\First c# Program\First c# Program\bin\Debug\net8.0\First c# Program.runtimeconfig.json
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\First c# Program\First c# Program\bin\Debug\net8.0\First c# Program.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\First c# Program\First c# Program\bin\Debug\net8.0\First c# Program.pdb
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\First c# Program\First c# Program\obj\Debug\net8.0\First c# Program.GeneratedMSBuildEditorConfig.editorconfig
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\First c# Program\First c# Program\obj\Debug\net8.0\First c# Program.AssemblyInfoInputs.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\First c# Program\First c# Program\obj\Debug\net8.0\First c# Program.AssemblyInfo.cs
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\First c# Program\First c# Program\obj\Debug\net8.0\First c# Program.csproj.CoreCompileInputs.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\First c# Program\First c# Program\obj\Debug\net8.0\First c# Program.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\First c# Program\First c# Program\obj\Debug\net8.0\refint\First c# Program.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\First c# Program\First c# Program\obj\Debug\net8.0\First c# Program.pdb
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\First c# Program\First c# Program\obj\Debug\net8.0\First c# Program.genruntimeconfig.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\First c# Program\First c# Program\obj\Debug\net8.0\ref\First c# Program.dll

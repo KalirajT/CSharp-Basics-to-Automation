@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\1 Kaliraj Devcare\\17 C# Learning\\C# Projects\\1_First c# Program\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{39528C82-793D-476F-837B-DE095406FAA8}|First c# Program\\First c# Program.csproj|e:\\1 kaliraj devcare\\17 c# learning\\c# projects\\1_first c# program\\first c# program\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{39528C82-793D-476F-837B-DE095406FAA8}|First c# Program\\First c# Program.csproj|solutionrelative:first c# program\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\1 Kaliraj Devcare\\17 C# Learning\\C# Projects\\1_First c# Program\\First c# Program\\Program.cs",
+              "RelativeDocumentMoniker": "First c# Program\\Program.cs",
+              "ToolTip": "E:\\1 Kaliraj Devcare\\17 C# Learning\\C# Projects\\1_First c# Program\\First c# Program\\Program.cs",
+              "RelativeToolTip": "First c# Program\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T11:19:50.925Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
