@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\1 Kaliraj Devcare\\17 C# Learning\\C# Projects\\21. WhileLoop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{94251CDB-4B7B-41A0-8165-EDACE1395C2C}|WhileLoop\\WhileLoop.csproj|e:\\1 kaliraj devcare\\17 c# learning\\c# projects\\21. whileloop\\whileloop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{94251CDB-4B7B-41A0-8165-EDACE1395C2C}|WhileLoop\\WhileLoop.csproj|solutionrelative:whileloop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\1 Kaliraj Devcare\\17 C# Learning\\C# Projects\\21. WhileLoop\\WhileLoop\\Program.cs",
+              "RelativeDocumentMoniker": "WhileLoop\\Program.cs",
+              "ToolTip": "E:\\1 Kaliraj Devcare\\17 C# Learning\\C# Projects\\21. WhileLoop\\WhileLoop\\Program.cs",
+              "RelativeToolTip": "WhileLoop\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T18:13:29.542Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

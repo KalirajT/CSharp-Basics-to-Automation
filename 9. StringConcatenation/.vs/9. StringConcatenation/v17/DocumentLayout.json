@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\1 Kaliraj Devcare\\17 C# Learning\\C# Projects\\9. StringConcatenation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EB470FAE-D3BA-4D3B-8248-1998CC05A1D4}|StringConcatenation\\StringConcatenation.csproj|e:\\1 kaliraj devcare\\17 c# learning\\c# projects\\9. stringconcatenation\\stringconcatenation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB470FAE-D3BA-4D3B-8248-1998CC05A1D4}|StringConcatenation\\StringConcatenation.csproj|solutionrelative:stringconcatenation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\1 Kaliraj Devcare\\17 C# Learning\\C# Projects\\9. StringConcatenation\\StringConcatenation\\Program.cs",
+              "RelativeDocumentMoniker": "StringConcatenation\\Program.cs",
+              "ToolTip": "E:\\1 Kaliraj Devcare\\17 C# Learning\\C# Projects\\9. StringConcatenation\\StringConcatenation\\Program.cs",
+              "RelativeToolTip": "StringConcatenation\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwBkAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-06T11:48:41.733Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

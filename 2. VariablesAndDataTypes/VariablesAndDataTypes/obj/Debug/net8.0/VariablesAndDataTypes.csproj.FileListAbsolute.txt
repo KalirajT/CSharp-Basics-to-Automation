@@ -1,0 +1,28 @@
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\VariablesAndDataTypes\VariablesAndDataTypes\bin\Debug\net8.0\VariablesAndDataTypes.exe
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\VariablesAndDataTypes\VariablesAndDataTypes\bin\Debug\net8.0\VariablesAndDataTypes.deps.json
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\VariablesAndDataTypes\VariablesAndDataTypes\bin\Debug\net8.0\VariablesAndDataTypes.runtimeconfig.json
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\VariablesAndDataTypes\VariablesAndDataTypes\bin\Debug\net8.0\VariablesAndDataTypes.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\VariablesAndDataTypes\VariablesAndDataTypes\bin\Debug\net8.0\VariablesAndDataTypes.pdb
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\VariablesAndDataTypes\VariablesAndDataTypes\obj\Debug\net8.0\VariablesAndDataTypes.GeneratedMSBuildEditorConfig.editorconfig
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\VariablesAndDataTypes\VariablesAndDataTypes\obj\Debug\net8.0\VariablesAndDataTypes.AssemblyInfoInputs.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\VariablesAndDataTypes\VariablesAndDataTypes\obj\Debug\net8.0\VariablesAndDataTypes.AssemblyInfo.cs
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\VariablesAndDataTypes\VariablesAndDataTypes\obj\Debug\net8.0\VariablesAndDataTypes.csproj.CoreCompileInputs.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\VariablesAndDataTypes\VariablesAndDataTypes\obj\Debug\net8.0\VariablesAndDataTypes.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\VariablesAndDataTypes\VariablesAndDataTypes\obj\Debug\net8.0\refint\VariablesAndDataTypes.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\VariablesAndDataTypes\VariablesAndDataTypes\obj\Debug\net8.0\VariablesAndDataTypes.pdb
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\VariablesAndDataTypes\VariablesAndDataTypes\obj\Debug\net8.0\VariablesAndDataTypes.genruntimeconfig.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\VariablesAndDataTypes\VariablesAndDataTypes\obj\Debug\net8.0\ref\VariablesAndDataTypes.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\2. VariablesAndDataTypes\VariablesAndDataTypes\bin\Debug\net8.0\VariablesAndDataTypes.exe
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\2. VariablesAndDataTypes\VariablesAndDataTypes\bin\Debug\net8.0\VariablesAndDataTypes.deps.json
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\2. VariablesAndDataTypes\VariablesAndDataTypes\bin\Debug\net8.0\VariablesAndDataTypes.runtimeconfig.json
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\2. VariablesAndDataTypes\VariablesAndDataTypes\bin\Debug\net8.0\VariablesAndDataTypes.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\2. VariablesAndDataTypes\VariablesAndDataTypes\bin\Debug\net8.0\VariablesAndDataTypes.pdb
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\2. VariablesAndDataTypes\VariablesAndDataTypes\obj\Debug\net8.0\VariablesAndDataTypes.GeneratedMSBuildEditorConfig.editorconfig
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\2. VariablesAndDataTypes\VariablesAndDataTypes\obj\Debug\net8.0\VariablesAndDataTypes.AssemblyInfoInputs.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\2. VariablesAndDataTypes\VariablesAndDataTypes\obj\Debug\net8.0\VariablesAndDataTypes.AssemblyInfo.cs
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\2. VariablesAndDataTypes\VariablesAndDataTypes\obj\Debug\net8.0\VariablesAndDataTypes.csproj.CoreCompileInputs.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\2. VariablesAndDataTypes\VariablesAndDataTypes\obj\Debug\net8.0\VariablesAndDataTypes.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\2. VariablesAndDataTypes\VariablesAndDataTypes\obj\Debug\net8.0\refint\VariablesAndDataTypes.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\2. VariablesAndDataTypes\VariablesAndDataTypes\obj\Debug\net8.0\VariablesAndDataTypes.pdb
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\2. VariablesAndDataTypes\VariablesAndDataTypes\obj\Debug\net8.0\VariablesAndDataTypes.genruntimeconfig.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\2. VariablesAndDataTypes\VariablesAndDataTypes\obj\Debug\net8.0\ref\VariablesAndDataTypes.dll

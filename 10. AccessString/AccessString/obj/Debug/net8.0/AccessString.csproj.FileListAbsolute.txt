@@ -1,0 +1,14 @@
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\10. AccessString\AccessString\bin\Debug\net8.0\AccessString.exe
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\10. AccessString\AccessString\bin\Debug\net8.0\AccessString.deps.json
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\10. AccessString\AccessString\bin\Debug\net8.0\AccessString.runtimeconfig.json
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\10. AccessString\AccessString\bin\Debug\net8.0\AccessString.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\10. AccessString\AccessString\bin\Debug\net8.0\AccessString.pdb
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\10. AccessString\AccessString\obj\Debug\net8.0\AccessString.GeneratedMSBuildEditorConfig.editorconfig
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\10. AccessString\AccessString\obj\Debug\net8.0\AccessString.AssemblyInfoInputs.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\10. AccessString\AccessString\obj\Debug\net8.0\AccessString.AssemblyInfo.cs
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\10. AccessString\AccessString\obj\Debug\net8.0\AccessString.csproj.CoreCompileInputs.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\10. AccessString\AccessString\obj\Debug\net8.0\AccessString.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\10. AccessString\AccessString\obj\Debug\net8.0\refint\AccessString.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\10. AccessString\AccessString\obj\Debug\net8.0\AccessString.pdb
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\10. AccessString\AccessString\obj\Debug\net8.0\AccessString.genruntimeconfig.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\10. AccessString\AccessString\obj\Debug\net8.0\ref\AccessString.dll

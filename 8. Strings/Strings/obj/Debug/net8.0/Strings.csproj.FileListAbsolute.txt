@@ -1,0 +1,14 @@
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\8. Strings\Strings\bin\Debug\net8.0\Strings.exe
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\8. Strings\Strings\bin\Debug\net8.0\Strings.deps.json
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\8. Strings\Strings\bin\Debug\net8.0\Strings.runtimeconfig.json
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\8. Strings\Strings\bin\Debug\net8.0\Strings.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\8. Strings\Strings\bin\Debug\net8.0\Strings.pdb
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\8. Strings\Strings\obj\Debug\net8.0\Strings.GeneratedMSBuildEditorConfig.editorconfig
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\8. Strings\Strings\obj\Debug\net8.0\Strings.AssemblyInfoInputs.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\8. Strings\Strings\obj\Debug\net8.0\Strings.AssemblyInfo.cs
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\8. Strings\Strings\obj\Debug\net8.0\Strings.csproj.CoreCompileInputs.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\8. Strings\Strings\obj\Debug\net8.0\Strings.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\8. Strings\Strings\obj\Debug\net8.0\refint\Strings.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\8. Strings\Strings\obj\Debug\net8.0\Strings.pdb
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\8. Strings\Strings\obj\Debug\net8.0\Strings.genruntimeconfig.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\8. Strings\Strings\obj\Debug\net8.0\ref\Strings.dll

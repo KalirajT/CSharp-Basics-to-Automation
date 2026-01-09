@@ -1,0 +1,14 @@
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\20. Switch\Switch\obj\Debug\net8.0\Switch.GeneratedMSBuildEditorConfig.editorconfig
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\20. Switch\Switch\obj\Debug\net8.0\Switch.AssemblyInfoInputs.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\20. Switch\Switch\obj\Debug\net8.0\Switch.AssemblyInfo.cs
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\20. Switch\Switch\obj\Debug\net8.0\Switch.csproj.CoreCompileInputs.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\20. Switch\Switch\bin\Debug\net8.0\Switch.exe
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\20. Switch\Switch\bin\Debug\net8.0\Switch.deps.json
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\20. Switch\Switch\bin\Debug\net8.0\Switch.runtimeconfig.json
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\20. Switch\Switch\bin\Debug\net8.0\Switch.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\20. Switch\Switch\bin\Debug\net8.0\Switch.pdb
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\20. Switch\Switch\obj\Debug\net8.0\Switch.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\20. Switch\Switch\obj\Debug\net8.0\refint\Switch.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\20. Switch\Switch\obj\Debug\net8.0\Switch.pdb
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\20. Switch\Switch\obj\Debug\net8.0\Switch.genruntimeconfig.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\20. Switch\Switch\obj\Debug\net8.0\ref\Switch.dll

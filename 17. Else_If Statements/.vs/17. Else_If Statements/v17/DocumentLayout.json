@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\1 Kaliraj Devcare\\17 C# Learning\\C# Projects\\17. Else_If Statements\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2BA92984-CBB0-4322-8B74-DCB5C4CD56ED}|Else_If Statements\\Else_If Statements.csproj|e:\\1 kaliraj devcare\\17 c# learning\\c# projects\\17. else_if statements\\else_if statements\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2BA92984-CBB0-4322-8B74-DCB5C4CD56ED}|Else_If Statements\\Else_If Statements.csproj|solutionrelative:else_if statements\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\1 Kaliraj Devcare\\17 C# Learning\\C# Projects\\17. Else_If Statements\\Else_If Statements\\Program.cs",
+              "RelativeDocumentMoniker": "Else_If Statements\\Program.cs",
+              "ToolTip": "E:\\1 Kaliraj Devcare\\17 C# Learning\\C# Projects\\17. Else_If Statements\\Else_If Statements\\Program.cs",
+              "RelativeToolTip": "Else_If Statements\\Program.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAgwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:46:19.538Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

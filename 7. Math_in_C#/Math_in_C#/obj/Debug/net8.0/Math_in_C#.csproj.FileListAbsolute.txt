@@ -1,0 +1,14 @@
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\7. Math_in_C#\Math_in_C#\bin\Debug\net8.0\Math_in_C#.exe
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\7. Math_in_C#\Math_in_C#\bin\Debug\net8.0\Math_in_C#.deps.json
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\7. Math_in_C#\Math_in_C#\bin\Debug\net8.0\Math_in_C#.runtimeconfig.json
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\7. Math_in_C#\Math_in_C#\bin\Debug\net8.0\Math_in_C#.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\7. Math_in_C#\Math_in_C#\bin\Debug\net8.0\Math_in_C#.pdb
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\7. Math_in_C#\Math_in_C#\obj\Debug\net8.0\Math_in_C#.GeneratedMSBuildEditorConfig.editorconfig
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\7. Math_in_C#\Math_in_C#\obj\Debug\net8.0\Math_in_C#.AssemblyInfoInputs.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\7. Math_in_C#\Math_in_C#\obj\Debug\net8.0\Math_in_C#.AssemblyInfo.cs
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\7. Math_in_C#\Math_in_C#\obj\Debug\net8.0\Math_in_C#.csproj.CoreCompileInputs.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\7. Math_in_C#\Math_in_C#\obj\Debug\net8.0\Math_in_C#.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\7. Math_in_C#\Math_in_C#\obj\Debug\net8.0\refint\Math_in_C#.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\7. Math_in_C#\Math_in_C#\obj\Debug\net8.0\Math_in_C#.pdb
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\7. Math_in_C#\Math_in_C#\obj\Debug\net8.0\Math_in_C#.genruntimeconfig.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\7. Math_in_C#\Math_in_C#\obj\Debug\net8.0\ref\Math_in_C#.dll

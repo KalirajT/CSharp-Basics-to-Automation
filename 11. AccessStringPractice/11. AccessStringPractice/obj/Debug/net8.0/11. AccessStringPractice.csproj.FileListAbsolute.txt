@@ -1,0 +1,14 @@
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\11. AccessStringPractice\11. AccessStringPractice\bin\Debug\net8.0\11. AccessStringPractice.exe
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\11. AccessStringPractice\11. AccessStringPractice\bin\Debug\net8.0\11. AccessStringPractice.deps.json
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\11. AccessStringPractice\11. AccessStringPractice\bin\Debug\net8.0\11. AccessStringPractice.runtimeconfig.json
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\11. AccessStringPractice\11. AccessStringPractice\bin\Debug\net8.0\11. AccessStringPractice.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\11. AccessStringPractice\11. AccessStringPractice\bin\Debug\net8.0\11. AccessStringPractice.pdb
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\11. AccessStringPractice\11. AccessStringPractice\obj\Debug\net8.0\11. AccessStringPractice.GeneratedMSBuildEditorConfig.editorconfig
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\11. AccessStringPractice\11. AccessStringPractice\obj\Debug\net8.0\11. AccessStringPractice.AssemblyInfoInputs.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\11. AccessStringPractice\11. AccessStringPractice\obj\Debug\net8.0\11. AccessStringPractice.AssemblyInfo.cs
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\11. AccessStringPractice\11. AccessStringPractice\obj\Debug\net8.0\11. AccessStringPractice.csproj.CoreCompileInputs.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\11. AccessStringPractice\11. AccessStringPractice\obj\Debug\net8.0\11. AccessStringPractice.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\11. AccessStringPractice\11. AccessStringPractice\obj\Debug\net8.0\refint\11. AccessStringPractice.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\11. AccessStringPractice\11. AccessStringPractice\obj\Debug\net8.0\11. AccessStringPractice.pdb
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\11. AccessStringPractice\11. AccessStringPractice\obj\Debug\net8.0\11. AccessStringPractice.genruntimeconfig.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\11. AccessStringPractice\11. AccessStringPractice\obj\Debug\net8.0\ref\11. AccessStringPractice.dll

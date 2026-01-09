@@ -1,0 +1,14 @@
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\12. AccessStringPractice2\12. AccessStringPractice2\bin\Debug\net8.0\12. AccessStringPractice2.exe
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\12. AccessStringPractice2\12. AccessStringPractice2\bin\Debug\net8.0\12. AccessStringPractice2.deps.json
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\12. AccessStringPractice2\12. AccessStringPractice2\bin\Debug\net8.0\12. AccessStringPractice2.runtimeconfig.json
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\12. AccessStringPractice2\12. AccessStringPractice2\bin\Debug\net8.0\12. AccessStringPractice2.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\12. AccessStringPractice2\12. AccessStringPractice2\bin\Debug\net8.0\12. AccessStringPractice2.pdb
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\12. AccessStringPractice2\12. AccessStringPractice2\obj\Debug\net8.0\12. AccessStringPractice2.GeneratedMSBuildEditorConfig.editorconfig
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\12. AccessStringPractice2\12. AccessStringPractice2\obj\Debug\net8.0\12. AccessStringPractice2.AssemblyInfoInputs.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\12. AccessStringPractice2\12. AccessStringPractice2\obj\Debug\net8.0\12. AccessStringPractice2.AssemblyInfo.cs
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\12. AccessStringPractice2\12. AccessStringPractice2\obj\Debug\net8.0\12. AccessStringPractice2.csproj.CoreCompileInputs.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\12. AccessStringPractice2\12. AccessStringPractice2\obj\Debug\net8.0\12. AccessStringPractice2.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\12. AccessStringPractice2\12. AccessStringPractice2\obj\Debug\net8.0\refint\12. AccessStringPractice2.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\12. AccessStringPractice2\12. AccessStringPractice2\obj\Debug\net8.0\12. AccessStringPractice2.pdb
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\12. AccessStringPractice2\12. AccessStringPractice2\obj\Debug\net8.0\12. AccessStringPractice2.genruntimeconfig.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\12. AccessStringPractice2\12. AccessStringPractice2\obj\Debug\net8.0\ref\12. AccessStringPractice2.dll

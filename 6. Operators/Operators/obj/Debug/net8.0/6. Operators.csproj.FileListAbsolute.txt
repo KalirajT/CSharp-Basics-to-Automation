@@ -1,0 +1,14 @@
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\6. Operators\Operators\bin\Debug\net8.0\6. Operators.exe
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\6. Operators\Operators\bin\Debug\net8.0\6. Operators.deps.json
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\6. Operators\Operators\bin\Debug\net8.0\6. Operators.runtimeconfig.json
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\6. Operators\Operators\bin\Debug\net8.0\6. Operators.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\6. Operators\Operators\bin\Debug\net8.0\6. Operators.pdb
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\6. Operators\Operators\obj\Debug\net8.0\6. Operators.GeneratedMSBuildEditorConfig.editorconfig
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\6. Operators\Operators\obj\Debug\net8.0\6. Operators.AssemblyInfoInputs.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\6. Operators\Operators\obj\Debug\net8.0\6. Operators.AssemblyInfo.cs
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\6. Operators\Operators\obj\Debug\net8.0\6. Operators.csproj.CoreCompileInputs.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\6. Operators\Operators\obj\Debug\net8.0\6. Operators.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\6. Operators\Operators\obj\Debug\net8.0\refint\6. Operators.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\6. Operators\Operators\obj\Debug\net8.0\6. Operators.pdb
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\6. Operators\Operators\obj\Debug\net8.0\6. Operators.genruntimeconfig.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\6. Operators\Operators\obj\Debug\net8.0\ref\6. Operators.dll

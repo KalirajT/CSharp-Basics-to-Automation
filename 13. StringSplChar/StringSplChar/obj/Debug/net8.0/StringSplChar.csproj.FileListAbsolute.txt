@@ -1,0 +1,14 @@
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\13. StringSplChar\StringSplChar\bin\Debug\net8.0\StringSplChar.exe
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\13. StringSplChar\StringSplChar\bin\Debug\net8.0\StringSplChar.deps.json
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\13. StringSplChar\StringSplChar\bin\Debug\net8.0\StringSplChar.runtimeconfig.json
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\13. StringSplChar\StringSplChar\bin\Debug\net8.0\StringSplChar.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\13. StringSplChar\StringSplChar\bin\Debug\net8.0\StringSplChar.pdb
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\13. StringSplChar\StringSplChar\obj\Debug\net8.0\StringSplChar.GeneratedMSBuildEditorConfig.editorconfig
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\13. StringSplChar\StringSplChar\obj\Debug\net8.0\StringSplChar.AssemblyInfoInputs.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\13. StringSplChar\StringSplChar\obj\Debug\net8.0\StringSplChar.AssemblyInfo.cs
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\13. StringSplChar\StringSplChar\obj\Debug\net8.0\StringSplChar.csproj.CoreCompileInputs.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\13. StringSplChar\StringSplChar\obj\Debug\net8.0\StringSplChar.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\13. StringSplChar\StringSplChar\obj\Debug\net8.0\refint\StringSplChar.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\13. StringSplChar\StringSplChar\obj\Debug\net8.0\StringSplChar.pdb
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\13. StringSplChar\StringSplChar\obj\Debug\net8.0\StringSplChar.genruntimeconfig.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\13. StringSplChar\StringSplChar\obj\Debug\net8.0\ref\StringSplChar.dll

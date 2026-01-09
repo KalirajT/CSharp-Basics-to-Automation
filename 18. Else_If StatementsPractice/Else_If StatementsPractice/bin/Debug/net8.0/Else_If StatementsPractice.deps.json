@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Else_If StatementsPractice/1.0.0": {
+        "runtime": {
+          "Else_If StatementsPractice.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Else_If StatementsPractice/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

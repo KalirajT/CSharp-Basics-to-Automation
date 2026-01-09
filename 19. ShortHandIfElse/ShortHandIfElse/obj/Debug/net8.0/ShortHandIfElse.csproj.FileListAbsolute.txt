@@ -1,0 +1,14 @@
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\19. ShortHandIfElse\ShortHandIfElse\bin\Debug\net8.0\ShortHandIfElse.exe
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\19. ShortHandIfElse\ShortHandIfElse\bin\Debug\net8.0\ShortHandIfElse.deps.json
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\19. ShortHandIfElse\ShortHandIfElse\bin\Debug\net8.0\ShortHandIfElse.runtimeconfig.json
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\19. ShortHandIfElse\ShortHandIfElse\bin\Debug\net8.0\ShortHandIfElse.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\19. ShortHandIfElse\ShortHandIfElse\bin\Debug\net8.0\ShortHandIfElse.pdb
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\19. ShortHandIfElse\ShortHandIfElse\obj\Debug\net8.0\ShortHandIfElse.GeneratedMSBuildEditorConfig.editorconfig
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\19. ShortHandIfElse\ShortHandIfElse\obj\Debug\net8.0\ShortHandIfElse.AssemblyInfoInputs.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\19. ShortHandIfElse\ShortHandIfElse\obj\Debug\net8.0\ShortHandIfElse.AssemblyInfo.cs
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\19. ShortHandIfElse\ShortHandIfElse\obj\Debug\net8.0\ShortHandIfElse.csproj.CoreCompileInputs.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\19. ShortHandIfElse\ShortHandIfElse\obj\Debug\net8.0\ShortHandIfElse.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\19. ShortHandIfElse\ShortHandIfElse\obj\Debug\net8.0\refint\ShortHandIfElse.dll
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\19. ShortHandIfElse\ShortHandIfElse\obj\Debug\net8.0\ShortHandIfElse.pdb
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\19. ShortHandIfElse\ShortHandIfElse\obj\Debug\net8.0\ShortHandIfElse.genruntimeconfig.cache
+E:\1 Kaliraj Devcare\17 C# Learning\C# Projects\19. ShortHandIfElse\ShortHandIfElse\obj\Debug\net8.0\ref\ShortHandIfElse.dll
